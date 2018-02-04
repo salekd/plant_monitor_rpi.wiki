@@ -159,6 +159,10 @@ and add the following line to schedule taking measurements at noon every day.
 
 You will need to generate new App password for 2-Step Verification in your Google account through https://security.google.com/settings/security/apppasswords and specify both your e-mail address and the code in the `raspberrypi.cfg` configuration file.
 
+```
+python3 send_email.py
+```
+
 
 
 ***
@@ -166,4 +170,8 @@ You will need to generate new App password for 2-Step Verification in your Googl
 
 ```
 sudo pip3 install twython
+```
+
+```
+python3 send_tweet.py
 ```
