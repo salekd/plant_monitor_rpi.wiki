@@ -1,3 +1,12 @@
+* [Basic setup](#basic-setup)
+* [Plant sensor](#plant-sensor)
+* [Camera](#camera)
+* [Email](#email)
+* [Twitter](#twitter)
+
+
+
+***
 ### Basic setup
 
 Install your favorite text editor.
