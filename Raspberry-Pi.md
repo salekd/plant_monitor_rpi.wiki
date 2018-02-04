@@ -1,7 +1,7 @@
 * [Basic setup](#basic-setup)
 * [Plant sensor](#plant-sensor)
 * [Camera](#camera)
-* [Email](#email)
+* [E-mail](#e-mail)
 * [Twitter](#twitter)
 
 
@@ -151,3 +151,15 @@ and add the following line to schedule taking measurements at noon every day.
 ```
 0 12 * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 take_photo.py
 ```
+
+
+
+***
+### E-mail
+
+You will need to generate new App password for 2-Step Verification in your Google account through https://security.google.com/settings/security/apppasswords and specify both your e-mail address and the code in the `raspberrypi.cfg` configuration file.
+
+
+
+***
+### Twitter
