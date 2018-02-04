@@ -157,10 +157,6 @@ and add the following line to schedule taking measurements at noon every day.
 ***
 ### E-mail
 
-```
-sudo pip3 install smtplib email
-```
-
 You will need to generate new App password for 2-Step Verification in your Google account through https://security.google.com/settings/security/apppasswords and specify both your e-mail address and the code in the `raspberrypi.cfg` configuration file.
 
 
