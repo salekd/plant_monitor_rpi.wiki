@@ -163,3 +163,7 @@ You will need to generate new App password for 2-Step Verification in your Googl
 
 ***
 ### Twitter
+
+```
+pip3 install tweepy
+```
