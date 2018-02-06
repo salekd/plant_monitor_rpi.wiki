@@ -1,6 +1,10 @@
 ### Jupyter notebooks
 
+JupyterHub is available here
 https://ec2-34-243-27-176.eu-west-1.compute.amazonaws.com:8000
+
+Example notebooks on how to analyse data stored on the server can be found in this repository here
+https://github.com/salekd/plant_monitor_rpi/tree/master/notebooks
 
 
 
