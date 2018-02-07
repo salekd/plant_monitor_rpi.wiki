@@ -9,6 +9,15 @@ https://github.com/salekd/plant_monitor_rpi/tree/master/notebooks
 
 
 ***
+### Infrared camera and Normalized Difference Vegetation Index
+
+https://publiclab.org/wiki/near-infrared-camera
+https://publiclab.org/wiki/ndvi-plots-ir-kit
+https://publiclab.org/notes/cfastie/04-20-2013/superblue
+
+
+
+***
 ### Time lapse
 
 ```
