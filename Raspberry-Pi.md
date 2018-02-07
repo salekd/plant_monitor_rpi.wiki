@@ -168,6 +168,8 @@ python3 send_email.py
 ***
 ### Twitter
 
+https://projects.raspberrypi.org/en/projects/getting-started-with-the-twitter-api
+
 ```
 sudo pip3 install twython
 ```
