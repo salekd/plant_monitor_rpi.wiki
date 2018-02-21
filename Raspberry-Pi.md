@@ -1,8 +1,8 @@
 * [Basic setup](#basic-setup)
 * [Plant sensor](#plant-sensor)
 * [Camera](#camera)
-* [SI1145 sensor)(#si1145-sensor)
-* [BME280 sensor)(#bme280-sensor)
+* [SI1145 sensor](#si1145-sensor)
+* [BME280 sensor](#bme280-sensor)
 * [E-mail](#e-mail)
 * [Twitter](#twitter)
 
