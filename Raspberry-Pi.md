@@ -162,7 +162,7 @@ and add the following line to schedule taking measurements at noon every day.
 ```
 git clone https://github.com/THP-JOE/Python_SI1145.git
 cd Python_SI1145
-sudo python setup.py install
+sudo python3 setup.py install
 ```
 
 
@@ -174,7 +174,7 @@ https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-
 https://pypi.python.org/pypi/RPi.bme280
 
 ```
-pip install RPi.bme280
+sudo pip3 install RPi.bme280
 ```
 
 
