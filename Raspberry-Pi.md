@@ -40,10 +40,12 @@ git clone https://github.com/salekd/plant_monitor_rpi.git
 
 http://www.huahuacaocao.com/product
 
-Get the Python package for reading the sensor data
+Get the Python package for reading the sensor data and install.
 
 ```
-git clone https://github.com/open-homeautomation/miflora.git 
+git clone https://github.com/open-homeautomation/miflora.git
+cd miflora
+sudo python3 setup.py install
 ```
 
 and read further information here
@@ -158,6 +160,8 @@ and add the following line to schedule taking measurements at noon every day.
 
 ***
 ### SI1145 sensor
+
+Get the Python package for reading the sensor data and install.
 
 ```
 git clone https://github.com/THP-JOE/Python_SI1145.git
