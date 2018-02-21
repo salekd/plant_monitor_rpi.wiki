@@ -1,6 +1,8 @@
 * [Basic setup](#basic-setup)
 * [Plant sensor](#plant-sensor)
 * [Camera](#camera)
+* [SI1145 sensor)(#si1145-sensor)
+* [BME280 sensor)(#bme280-sensor)
 * [E-mail](#e-mail)
 * [Twitter](#twitter)
 
@@ -150,6 +152,29 @@ and add the following line to schedule taking measurements at noon every day.
 
 ```
 0 12 * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 take_photo.py
+```
+
+
+
+***
+### SI1145 sensor
+
+```
+git clone https://github.com/THP-JOE/Python_SI1145.git
+cd Python_SI1145
+sudo python setup.py install
+```
+
+
+
+***
+### BME280 sensor
+
+https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-sensor-in-python/
+https://pypi.python.org/pypi/RPi.bme280
+
+```
+pip install RPi.bme280
 ```
 
 
