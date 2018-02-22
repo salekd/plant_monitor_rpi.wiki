@@ -87,7 +87,7 @@ There is a script in this repository for reading the sensor data and uploading t
 cd /home/pi/plant_monitor
 ```
 
-specify the device MAC address and the REST API URL in the 'raspberrypi.cfg' configuration file and run the python script.
+specify the device MAC address and the REST API URL in the `raspberrypi.cfg` configuration file and run the python script.
 
 ```
 python3 take_measurement.py
@@ -102,7 +102,7 @@ crontab -e
 and add the following line to schedule taking measurements twice a day, at 6am and 6pm.
 
 ```
-0 6,18 * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 take_measurement.py
+0 6,18 * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 read_miflora.py
 ```
 
 
