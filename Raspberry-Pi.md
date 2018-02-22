@@ -169,6 +169,8 @@ cd Python_SI1145
 sudo python3 setup.py install
 ```
 
+Specify a unique identifier you wish to use for your Raspberry Pi in `raspberrypi.cfg`. One of the options is to use the serial number. It can be obtained in the following way.
+
 ```
 cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2
 ```
@@ -180,6 +182,7 @@ cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2
 
 https://www.raspberrypi-spy.co.uk/2016/07/using-bme280-i2c-temperature-pressure-sensor-in-python/
 https://pypi.python.org/pypi/RPi.bme280
+https://github.com/rm-hull/bme280
 
 ```
 sudo pip3 install RPi.bme280
