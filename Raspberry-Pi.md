@@ -90,7 +90,7 @@ cd /home/pi/plant_monitor
 specify the device MAC address and the REST API URL in the `raspberrypi.cfg` configuration file and run the python script.
 
 ```
-python3 take_measurement.py
+python3 read_miflora.py
 ```
 
 Taking measurements automatically can be scheduled using cron jobs. Edit crontab
@@ -175,6 +175,10 @@ Specify a unique identifier you wish to use for your Raspberry Pi in `raspberryp
 cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2
 ```
 
+```
+python3 read_SI11145.py
+```
+
 
 
 ***
@@ -186,6 +190,10 @@ https://github.com/rm-hull/bme280
 
 ```
 sudo pip3 install RPi.bme280
+```
+
+```
+python3 read_BME280.py
 ```
 
 
