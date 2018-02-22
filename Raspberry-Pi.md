@@ -169,6 +169,10 @@ cd Python_SI1145
 sudo python3 setup.py install
 ```
 
+```
+cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2
+```
+
 
 
 ***
