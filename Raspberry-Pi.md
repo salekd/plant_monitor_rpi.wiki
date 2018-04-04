@@ -45,6 +45,7 @@ Get the Python package for reading the sensor data and install.
 ```
 git clone https://github.com/open-homeautomation/miflora.git
 cd miflora
+git checkout v0.2.0
 sudo python3 setup.py install
 ```
 
