@@ -1,5 +1,17 @@
 ### Wiring
 
+The setup consists of the following components:
+* watering pump (DC 5V, USB connector)
+* relay switch
+* USB connector board
+
+The VCC and GND wires from the USB connector board go into the relay switch. This is how to connect Raspberry Pi pins:
+* pin 2 (5V) to VCC on the USB connector board
+* pin 6 (GND) to GND on the USB connector board
+* pin 9 (GND) to GND on the relay switch
+* pin 12 (GPIO 18) to SIG on the relay switch
+* pin 1 (3.3V) to VCC on the relay switch
+
 
 
 ***
