@@ -7,7 +7,7 @@ Example notebooks on how to analyse data stored on the server can be found in th
 https://github.com/salekd/plant_monitor_rpi/tree/master/notebooks
 
 The measurements can be viewed in the dashboard here
-https://ec2-34-243-27-176.eu-west-1.compute.amazonaws.com:8050
+http://ec2-34-243-27-176.eu-west-1.compute.amazonaws.com:8050
 
 
 
