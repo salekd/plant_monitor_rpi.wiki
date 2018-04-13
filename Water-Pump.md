@@ -36,11 +36,22 @@ echo "18" > /sys/class/gpio/unexport
 ***
 ### Automated plant watering
 
+Install the python package for controlling GPIO pins.
+
 ```
 sudo pip3 install RPi.GPIO
 ```
 
-`crontab -e`
+The following script pumps water in case the moisture gets below a predefined threshold 
+https://github.com/salekd/plant_monitor_rpi/blob/master/pump.py
+
+Edit crontab
+
+```
+crontab -e
+```
+
+and add the following line to schedule automatic watering
 
 ```
 30 * * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 pump.py
