@@ -1,3 +1,10 @@
+### Wiring
+
+
+
+***
+### IO pin control from the command line
+
 Set GPIO 18 for output:
 
 ```
@@ -25,8 +32,16 @@ echo "18" > /sys/class/gpio/unexport
 ```
 
 
+
 ***
+### Automated plant watering
 
 ```
 sudo pip3 install RPi.GPIO
+```
+
+`crontab -e`
+
+```
+30 * * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 pump.py
 ```
