@@ -65,7 +65,7 @@ sudo pip3 install RPi.GPIO
 
 The `pump.py` script pumps water in case the moisture gets below a predefined threshold.
 The moisture threshold and the pumping time are configured in `raspberrypi.cfg`.
-I am using 10 s which pumps roughly 250 ml.
+In my experience, roughly 250 ml water gets pumped in 10 s.
 
 Edit crontab
 
