@@ -63,8 +63,9 @@ Install the python package for controlling GPIO pins.
 sudo pip3 install RPi.GPIO
 ```
 
-The following script pumps water in case the moisture gets below a predefined threshold 
-https://github.com/salekd/plant_monitor_rpi/blob/master/pump.py
+The `pump.py` script pumps water in case the moisture gets below a predefined threshold.
+The moisture threshold and the pumping time are configured in `raspberrypi.cfg`.
+I am using 10s which pumps roughly 250ml.
 
 Edit crontab
 
