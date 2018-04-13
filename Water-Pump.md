@@ -23,3 +23,10 @@ Release the pin in the end:
 ```
 echo "2" > /sys/class/gpio/unexport
 ```
+
+
+***
+
+```
+sudo pip3 install RPi.GPIO
+```
