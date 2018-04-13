@@ -1,9 +1,17 @@
+A water pump can be used for automated plant watering.
+
+![](https://github.com/salekd/rpizero_relay/blob/master/pump.JPG)
+
+
+
 ### Wiring
 
 The setup consists of the following components:
 * watering pump (DC 5V, USB connector)
 * relay switch
 * USB connector board
+
+![](https://github.com/salekd/rpizero_relay/blob/master/wires.JPG)
 
 The VCC and GND wires from the USB connector board go into the relay switch. This is how to connect Raspberry Pi pins:
 * pin 2 (5V) to VCC on the USB connector board
@@ -63,7 +71,7 @@ Edit crontab
 crontab -e
 ```
 
-and add the following line to schedule automatic watering
+and add the following line to schedule automatic plant watering
 
 ```
 30 * * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 pump.py
