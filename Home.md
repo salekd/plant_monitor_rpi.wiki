@@ -4,6 +4,7 @@ Plant monitor is a school project where students can monitor health of their pla
 
 **The following pages provide instructions for students.** See:
 * [[Raspberry Pi|Raspberry-Pi]] for the installation of software on Raspberry Pi,
-* [[Analysis|Analysis]] for analyzing data.
+* [[Analysis|Analysis]] for analyzing data,
+* [[Water Pump|Water-Pump]] for automated plant watering.
 
 Details on the solution running in Amazon Web Services can be found in a dedicated repository here https://github.com/salekd/plant_monitor_aws/wiki
