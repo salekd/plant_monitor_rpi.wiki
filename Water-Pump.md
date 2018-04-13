@@ -76,5 +76,5 @@ crontab -e
 and add the following line to schedule automatic plant watering
 
 ```
-30 * * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 pump.py
+30 * * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 pump.py >> /home/pi/pump.log 2>&1
 ```
