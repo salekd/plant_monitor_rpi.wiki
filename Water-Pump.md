@@ -4,6 +4,7 @@ A water pump can be used for automated plant watering.
 
 
 
+***
 ### Wiring
 
 The setup consists of the following components:
