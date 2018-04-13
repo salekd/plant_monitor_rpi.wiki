@@ -145,16 +145,22 @@ Similar to taking measurements using the plant sensor, there is a Python script 
 python3 take_photo.py
 ```
 
+The script uses a unique identifier as part of the image name. The unique identifier you wish to use for your Raspberry Pi can be configured in `raspberrypi.cfg`. One of the options is to use the serial number. It can be obtained in the following way.
+
+```
+cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2
+```
+
 Taking snapshots automatically can be scheduled using cron jobs. Edit crontab
 
 ```
 crontab -e
 ```
 
-and add the following line to schedule taking measurements at noon every day.
+and add the following line to schedule taking measurements every hour during a day.
 
 ```
-0 12 * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 take_photo.py
+0 6-18 * * * cd /home/pi/plant_monitor_rpi && /usr/bin/python3 take_photo.py
 ```
 
 
@@ -168,12 +174,6 @@ Get the Python package for reading the sensor data and install.
 git clone https://github.com/THP-JOE/Python_SI1145.git
 cd Python_SI1145
 sudo python3 setup.py install
-```
-
-Specify a unique identifier you wish to use for your Raspberry Pi in `raspberrypi.cfg`. One of the options is to use the serial number. It can be obtained in the following way.
-
-```
-cat /proc/cpuinfo | grep Serial | cut -d ' ' -f 2
 ```
 
 ```
