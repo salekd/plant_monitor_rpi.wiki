@@ -2,7 +2,7 @@
 
 Plant monitor is a school project where students can monitor health of their plants with Raspberry Pi and share data on Amazon Web Services.
 
-**The following pages provide instructions for students.** See:
+**The following pages describe the Raspberry Pi setup and how to analyze data.** See:
 * [[Raspberry Pi|Raspberry-Pi]] for the installation of software on Raspberry Pi,
 * [[Analysis|Analysis]] for analyzing data,
 * [[Water Pump|Water-Pump]] for automated plant watering,
