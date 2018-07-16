@@ -20,7 +20,9 @@ brew install mosquitto
 
 Publicly available Mosquitto MQTT server/broker: http://test.mosquitto.org/
 
+```
 mosquitto_sub -h test.mosquitto.org -t "salekd/iot_kafka/plant_monitor" -v
+```
 
 
 
