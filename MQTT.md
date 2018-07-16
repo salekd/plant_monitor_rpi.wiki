@@ -1,0 +1,1 @@
+Eclipse Paho MQTT Python client library: https://pypi.org/project/paho-mqtt/
