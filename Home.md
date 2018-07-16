@@ -6,7 +6,7 @@ Plant monitor is a school project where students can monitor health of their pla
 * [[Raspberry Pi|Raspberry-Pi]] for the installation of software on Raspberry Pi,
 * [[Analysis|Analysis]] for analyzing data,
 * [[Water Pump|Water-Pump]] for automated plant watering,
-* [[MQTT|MQTT]] for sending measurements over MQTT.
+* [[MQTT|https://github.com/salekd/iot_kafka/wiki/MQTT]] for sending measurements over MQTT.
 
 Details on the solution running in Amazon Web Services can be found in a dedicated repository here https://github.com/salekd/plant_monitor_aws/wiki
 
